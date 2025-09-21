@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+
+    }
+    .form1{
+      margin: 40px auto;
+      padding: 30px;
+      border: 2px solid black;
+      width: 500px;
+      background-color: #beec33;
+    }
+    h1{
+      text-align: center;
+      color: black;
+    }
+    label{
+      width: 100px;
+      font-weight: bold;
+    }
+    input[type="text"], input[type="password"], input[type="email"], textarea, select {
+      width: 60%;
+      padding: 5px;
+      margin: 5px 0;
+      border: 1px solid #999;
+      border-radius: 3px;
+    }
+    .form-group{
+      margin-bottom: 15px;
+    }
+    textarea{
+      width: 95%;
+      height: 60px;
+    }
+    .educ{
+      font-weight: bold;
+      text-align: center;
+      color: red;
+      margin-top:15px;
+      margin-bottom: 5px;
+    }
+    .section-title{
+      text-align: center;
+      font-weight: bold;
+      margin-top:15px ;
+      margin-bottom: 5px;
+      color: red;
+    }
+    
+    .submit-btn{
+      display: block;
+      width: 100px;
+      margin: 20px auto;
+      padding: 10px;
+      background-color: orange;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer
+
+    }
+  </style>
+  <div class="form1">
+    <h1>Personal Details</h1>
+    <form action="">
+      <label>Name:</label>
+    <input type="text" name="name"><br>
+
+    <label>Password:</label>
+    <input type="password" name="password"><br>
+
+    <label>E-mail id:</label>
+    <input type="email" name="email"><br>
+
+    <label>Gender</label>
+    <input type="radio" name="gender" value="male">male
+    <input type="radio" name="gender" value="female">Female <br>
+
+    <label>Contact#:</label>
+    <input type="number" name="content"><br>
+
+    <div class="educ">Educational Qualification</div>
+
+    <label for="">Degree:</label>
+    <select>
+      <option>--Select Group--</option>
+      <option>BCA</option>
+      <option>MCA</option>
+      <option>BA</option>
+    </select><br>
+
+    <label>Engineering:</label>
+    <select name="" id="">
+      <option>--Select Group--</option>
+      <option>Mechanical</option>
+      <option>Civil</option>
+      <option>Computer Applic..</option>
+
+    </select><br>
+     <div class="form-group">
+        <label>Hobbies:</label>
+        <input type="checkbox" name="hobby" value="chess"> Playing Chess
+        <input type="checkbox" name="hobby" value="reading"> Reading Books
+      </div>
+
+    <div class="section-title">Address</div>
+      <textarea name="address"></textarea><br>
+
+      <label>Attach Resume:</label>
+      <input type="file" name="resume"><br>
+
+      <button type="submit" class="submit-btn">SUBMIT</button>
+      
+    
+    </form>
+    
+
+  </div>
+</body>
+</html>
